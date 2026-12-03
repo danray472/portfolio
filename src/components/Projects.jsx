@@ -39,7 +39,7 @@ const Projects = () => {
       description: "A business website for Aldeon World, specializing in tender and contract services, premium supplies, branding, construction, and interior design.",
       image: aldeonWorld,
       githubLink: "https://github.com/danray472/aldeon-world.git",
-      rendaLink: "https://aldeonworld.com/"
+      rendaLink: "https://danray472.github.io/aldeon-world/"
     },
     {
       title: "E-commerce Website",
